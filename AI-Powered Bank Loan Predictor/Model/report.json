@@ -1,0 +1,31 @@
+{
+  "applications": 614,
+  "accuracy_if_always_approved": 0.687,
+  "accuracy_from_credit_history_alone": 0.809,
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 0.808,
+      "roc_auc": 0.749,
+      "good_loans_approved": "413 of 422",
+      "bad_loans_rejected": "83 of 192"
+    },
+    "Random Forest": {
+      "accuracy": 0.809,
+      "roc_auc": 0.755,
+      "good_loans_approved": "414 of 422",
+      "bad_loans_rejected": "83 of 192"
+    },
+    "Multilayer Perceptron": {
+      "accuracy": 0.808,
+      "roc_auc": 0.763,
+      "good_loans_approved": "411 of 422",
+      "bad_loans_rejected": "85 of 192"
+    },
+    "Average of the three": {
+      "accuracy": 0.806,
+      "roc_auc": 0.764,
+      "good_loans_approved": "412 of 422",
+      "bad_loans_rejected": "83 of 192"
+    }
+  }
+}

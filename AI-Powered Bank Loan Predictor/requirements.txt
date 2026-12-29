@@ -1,7 +1,9 @@
-scikit-learn==0.22.1
-numpy
+flask
+joblib
+keras==3.4.1
+numpy<2
 pandas
-matplotlib
-streamlit==0.76.0
-Pillow
-seaoborn
+requests
+scikit-learn==1.3.2
+streamlit
+tensorflow-cpu==2.16.2
